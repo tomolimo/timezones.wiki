@@ -1,7 +1,5 @@
 Welcome to the timezones wiki!
 
-h1. Wiki
-
 h2. [[Description]]
 
 h2. [[GLPI compliance]]
