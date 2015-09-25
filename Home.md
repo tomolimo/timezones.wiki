@@ -1,18 +1,18 @@
 Welcome to the timezones wiki!
 
-h2. [[Description]]
+## [[Description]]
 
-h2. [[GLPI compliance]]
+## [[GLPI compliance]]
 
-h2. [[Requirements]] 
+## [[Requirements]] 
 
-h2. [[Installation]] 
+## [[Installation]] 
 
-h2. [[Configuration]] 
+## [[Configuration]] 
 
-h2. [[Uninstall plugin]]
+## [[Uninstall plugin]]
 
-h2. [[Plugin Update]]
+## [[Plugin Update]]
 
-h2. [[Very important note]]
+## [[Very important note]]
 
