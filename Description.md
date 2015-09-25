@@ -1,6 +1,5 @@
 ![](https://raw.githubusercontent.com/tomolimo/timezones/master/timezones.png)
 
-# Description
 
 This plugin can be used to manage multi-timezones.
 Imagine: your GLPI users are globally located. Some are in America, some in Europe, and some in Asia.
