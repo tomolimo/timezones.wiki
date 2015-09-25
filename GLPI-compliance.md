@@ -6,4 +6,4 @@ This plugin has been successfully tested with the following versions of GLPI:
 * 0.90
 
 
-Thank you to tell me for any other versions, or for any issues.
+Thank you to tell me for any other versions, or for any issues: https://github.com/tomolimo/timezones/issues
