@@ -1,4 +1,4 @@
-### 1 - Mysql DB time_zone tables (master + slave) (don't forget to restart mysql). See [[Requirements#mySQL-time-zones-installation|mySQL time zone tables]]
+### 1 - Mysql DB time_zone tables (master + slave) (don't forget to restart mysql). See [mySQL time zone tables](https://github.com/tomolimo/timezones/wiki/Requirements#mysql-time-zones-installation)
 
 ### 2 - Grant 'SELECT' privilege to GLPI database user to 
 
