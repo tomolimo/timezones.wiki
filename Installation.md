@@ -18,7 +18,7 @@
 >
 > This privilege is used by plugin to prevent activation in case some fields have not been converted from DATETIME to TIMESTAMP type.
 
-### 3 - PHP timezonedb settings. See [[https://github.com/tomolimo/timezones/wiki/Requirements#php-time-zones-installation|PHP timezonedb]]
+### 3 - PHP timezonedb settings. See [PHP timezonedb](https://github.com/tomolimo/timezones/wiki/Requirements#php-time-zones-installation)
 
 
 ### 4 - Copy 'Timezones' plugin folder into the 'plugins' folder of GLPI (like for any other plugin)
