@@ -10,12 +10,12 @@ phpinfo() should return something like that:
 <pre>
 date
 date/time support  enabled  
-"Olson" Timezone Database Version  2014.1
+"Olson" Timezone Database Version  2015.3
 Timezone Database  internal  
 Default timezone  Europe/Paris 
 </pre> 
 
-2014.1 means timezonedb version is year 2015 5th edition.
+2015.3 means timezonedb version is year 2015 3rd edition.
 
 Please note that if you get the following result <pre>0.system</pre>It means that your PHP use the system timezone database so ensure it is up-to-date (tzdata package). The pecl/timezonedb doesn't make sense in this case.
 
@@ -29,7 +29,7 @@ and in this case, you should get something like
 date
 
 date/time support  enabled  
-"Olson" Timezone Database Version  2015.5  
+"Olson" Timezone Database Version  2015.3  
 Timezone Database  external  
 Default timezone  Europe/Paris  
 </pre>
