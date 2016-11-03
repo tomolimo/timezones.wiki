@@ -2,6 +2,9 @@
 
 You have to follow this topic: https://dev.mysql.com/doc/refman/5.6/en/time-zone-support.html#time-zone-installation
 
+## MariaDB time zones installation:
+
+You may follow the same topic than for MySQL, and select either the zipped tables or the zipped SQL statements. To choose, just check the type of the `time_zone` tables in `mysql` DB : if it's MyISAM then use the zipped tables, it it's InnoDB then use zipped SQL statements.
 
 ## PHP time zones installation:
 
