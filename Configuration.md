@@ -10,3 +10,5 @@ By default it will be the server default timezone (i.e.: the PHP default one).
 
 By default it will be the server default timezone (i.e.: the PHP default one).
 
+### Example of user's preferences with GLPi 9.1:
+[[images/2016-11-03 08_00_38-GLPI - User Settings.png]]
